@@ -1,0 +1,21 @@
+{
+    "name": "@losdol-ui/tailwind",
+    "version": "0.1.0",
+    "description": "Tailwind CSS preset for LosDol UI components",
+    "type": "module",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.mjs",
+    "types": "./dist/index.d.ts",
+    "scripts": {
+      "build": "echo 'Tailwind build skipped'"
+    },
+    "peerDependencies": {
+      "vue": "^3.3.0"
+    },
+    "devDependencies": {
+      "@vitejs/plugin-vue": "^5.0.0",
+      "typescript": "^5.3.0",
+      "vite": "^5.0.0",
+      "vue": "^3.4.0"
+    }
+  }

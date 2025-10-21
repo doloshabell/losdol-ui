@@ -1,0 +1,23 @@
+{
+    "compilerOptions": {
+      "target": "ES2020",
+      "module": "ESNext",
+      "lib": ["ES2020", "DOM", "DOM.Iterable"],
+      "moduleResolution": "bundler",
+      "resolveJsonModule": true,
+      "jsx": "preserve",
+      "jsxImportSource": "vue",
+      "strict": true,
+      "noUnusedLocals": true,
+      "noUnusedParameters": true,
+      "noFallthroughCasesInSwitch": true,
+      "skipLibCheck": true,
+      "esModuleInterop": true,
+      "declaration": true,
+      "declarationMap": true,
+      "sourceMap": true,
+      "types": ["vite/client", "vitest/globals"]
+    },
+    "include": ["packages/**/*", "playground/**/*", "tests/**/*"],
+    "exclude": ["node_modules", "dist", "**/dist"]
+  }
